@@ -2,9 +2,11 @@
 
 # 索引 {.unnumbered}
 
-作成中です。
+索引は、言葉が説明されているページを探せるようにまとめた一覧です。作成中です。
 
 # 参考文献 {.unnumbered}
+
+参考文献は、この冊子を作るときに参考にした資料です。学習指導要領は、学校で学ぶ内容などについて文部科学省が定めた基準です。
 
 ```{=latex}
 \begingroup
@@ -36,4 +38,4 @@
 
 - 書名：自然科学の最小参考書
 - 対象：小学6年生以上
-- ライセンス：[CC0 1.0 全世界](https://creativecommons.org/publicdomain/zero/1.0/deed.ja)
+- ライセンス（利用の条件）：[CC0 1.0 全世界](https://creativecommons.org/publicdomain/zero/1.0/deed.ja)。著作権などを法律で認められる範囲で手放し、許可を取らずに利用できるようにするための表示です。
