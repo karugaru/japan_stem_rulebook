@@ -8,6 +8,7 @@ input-files:
   - pdf/06-earth-science.md
   - pdf/07-astronomy.md
   - pdf/08-information.md
+  - pdf/appendix.md
   - pdf/09-back-matter.md
 pdf-engine: lualatex
 pdf-engine-opts:

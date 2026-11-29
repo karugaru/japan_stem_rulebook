@@ -37,6 +37,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\build-pdf.ps1
 - [pdf/06-earth-science.md](pdf/06-earth-science.md)：第6章 地学
 - [pdf/07-astronomy.md](pdf/07-astronomy.md)：第7章 天文学
 - [pdf/08-information.md](pdf/08-information.md)：第8章 情報
+- [pdf/appendix.md](pdf/appendix.md)：付録（元素周期表、参照表、数学の数表など）
 - [pdf/09-back-matter.md](pdf/09-back-matter.md)：索引、あとがき、奥付
 - [pdf/booklet.yaml](pdf/booklet.yaml)：原稿の入力順や用紙サイズなどの設定
 - [scripts/build-pdf.ps1](scripts/build-pdf.ps1)：PDF生成スクリプト
